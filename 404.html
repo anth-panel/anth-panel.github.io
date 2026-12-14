@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Page not found — Anthracite</title>
+    <meta name="robots" content="noindex" />
+    <link rel="icon" href="assets/icon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="assets/styles.css" />
+    <style>
+      .notfound {
+        min-height: 70vh;
+        display: grid;
+        align-content: center;
+        gap: 1rem;
+        padding: 4rem 0;
+      }
+      .notfound .code {
+        font-family: var(--mono);
+        font-size: 0.72rem;
+        letter-spacing: 0.1em;
+        text-transform: uppercase;
+        color: var(--blue);
+      }
+      .notfound p {
+        max-width: 32rem;
+        color: var(--muted);
+      }
+    </style>
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="/" aria-label="Anthracite home">
+        <img src="assets/icon.svg" alt="" width="30" height="30" />
+        <span>Anthracite</span>
+      </a>
+    </header>
+    <main class="wrap notfound">
+      <span class="code">404</span>
+      <h1>Nothing composed here.</h1>
+      <p>
+        This path does not exist. The project homepage, the demo and the source
+        are one click away.
+      </p>
+      <div class="actions">
+        <a class="button" href="/">Back home <span aria-hidden="true">→</span></a>
+        <a class="button ghost" href="https://github.com/anth-panel/anthracite-panel"
+          >GitHub <span aria-hidden="true">↗</span></a
+        >
+      </div>
+    </main>
+  </body>
+</html>
